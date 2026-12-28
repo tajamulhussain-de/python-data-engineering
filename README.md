@@ -64,7 +64,7 @@ The final project will implement a modular ETL architecture.
                   v
           BUSINESS REPORTING
 
-
+```mermaid
 ## Repository Structure
 
 python-data-engineering/
@@ -83,7 +83,7 @@ python-data-engineering/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-
+```
 ## Development Environment
 
 * Python 3.10+
