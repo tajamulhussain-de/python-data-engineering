@@ -64,21 +64,37 @@ The final project will implement a modular ETL architecture.
                   v
           BUSINESS REPORTING
 
-```mermaid
-## Repository Structure
-
+```text
 python-data-engineering/
 │
 ├── 01_python_fundamentals/
+│   ├── 01_variables_and_data_types.py
+│   ├── 02_conditions_and_loops.py
+│   ├── 03_functions.py
+│   ├── 04_customer_data.py
+│   └── README.md
+│
 ├── 02_advanced_python/
+│
 ├── 03_data_processing/
+│
 ├── 04_api_integration/
+│
 ├── 05_database_connectivity/
 │
 ├── 06_retail_data_pipeline/
 │   ├── data/
+│   │   ├── raw/
+│   │   └── processed/
+│   │
 │   ├── src/
-│   └── tests/
+│   │   ├── extract.py
+│   │   ├── transform.py
+│   │   ├── load.py
+│   │   └── pipeline.py
+│   │
+│   ├── tests/
+│   └── README.md
 │
 ├── requirements.txt
 ├── .gitignore
