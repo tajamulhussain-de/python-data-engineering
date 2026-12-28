@@ -40,7 +40,7 @@ Module	Description
 ## Project Architecture
 
 The final project will implement a modular ETL architecture.
-```mermaid
+
              DATA SOURCES
                   |
           +-------+-------+
@@ -63,7 +63,7 @@ The final project will implement a modular ETL architecture.
                   |
                   v
           BUSINESS REPORTING
-```
+
 
 ## Repository Structure
 
