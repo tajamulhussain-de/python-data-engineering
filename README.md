@@ -1,6 +1,6 @@
-🐍 Python for Data Engineering
+# 🐍 Python for Data Engineering
 
-🚀 End-to-End Python Engineering and ETL Development
+## 🚀 End-to-End Python Engineering and ETL Development
 
 A practical Python data engineering project focused on building reusable, maintainable, and scalable data processing solutions through real-world programming examples and end-to-end ETL pipeline implementations.
 
@@ -18,7 +18,7 @@ The project progresses from Python fundamentals to advanced programming, file pr
 
 ⸻
 
-📑 Table of Contents
+# 📑 Table of Contents
 
 1. Project Overview
 2. Project Objectives
@@ -42,7 +42,7 @@ The project progresses from Python fundamentals to advanced programming, file pr
 
 ⸻
 
-📌 Project Overview
+# 📌 Project Overview
 
 This project demonstrates how Python can be applied to modern data engineering workflows.
 
@@ -56,7 +56,7 @@ The solution follows a modular ETL architecture:
 
 Extract → Transform → Load
 
-⭐ Key Capabilities
+# ⭐ Key Capabilities
 
 * Python fundamentals and advanced programming.
 * Reusable functions and modular code organization.
@@ -73,7 +73,7 @@ Extract → Transform → Load
 
 ⸻
 
-🎯 Project Objectives
+# 🎯 Project Objectives
 
 The primary objectives of this project are:
 
@@ -88,13 +88,13 @@ The primary objectives of this project are:
 
 ⸻
 
-🏗️ Architecture
+# 🏗️ Architecture
 
 The project follows a modular Python data engineering architecture.
 
 The final implementation will process data from multiple sources, apply transformation and business logic, and load the resulting datasets into PostgreSQL for analytical consumption.
 
-High-Level Architecture
+# High-Level Architecture
 
 <p align="center">
   <img src="images/python_data_engineering_architecture.png"
@@ -102,8 +102,9 @@ High-Level Architecture
        width="100%">
 </p>
 
-Architecture Flow
+#Architecture Flow
 
+```mermaid
 flowchart TB
     A["Source Systems"]
     A --> B["CSV Files"]
@@ -123,8 +124,9 @@ flowchart TB
     L -.-> I
     M["Unit Testing"] -.-> G
     M -.-> I
+```
 
-Architecture Components
+# Architecture Components
 
 Component	Responsibility
 Source Systems	Provide data through files and APIs.
@@ -139,7 +141,7 @@ Unit Testing	Verify reusable functions and transformations.
 
 ⸻
 
-🛠️ Technology Stack
+# 🛠️ Technology Stack
 
 The project uses Python and supporting libraries for data processing, API integration, database connectivity, and software development.
 
@@ -162,7 +164,7 @@ Third-party libraries will be introduced as required by individual modules. Init
 
 ⸻
 
-📚 Project Modules
+# 📚 Project Modules
 
 The project is divided into seven modules to demonstrate Python programming and its application to data engineering.
 
@@ -177,7 +179,7 @@ Module	Description	Status
 
 ⸻
 
-1. 🐍 Python Fundamentals
+# 1. 🐍 Python Fundamentals
 
 Introduces the core Python concepts required for data engineering development.
 
@@ -210,7 +212,7 @@ File	Description
 
 ⸻
 
-2. ⚙️ Advanced Python Programming
+# 2. ⚙️ Advanced Python Programming
 
 Introduces programming concepts used to develop reusable and maintainable data engineering applications.
 
@@ -237,7 +239,7 @@ Implementation Status: 📋 Planned.
 
 ⸻
 
-3. 📂 File Handling and Data Processing
+# 3. 📂 File Handling and Data Processing
 
 Demonstrates processing structured datasets using Python and data processing libraries.
 
@@ -265,7 +267,7 @@ Implementation Status: 📋 Planned.
 
 ⸻
 
-4. 🌐 REST API Integration
+# 4. 🌐 REST API Integration
 
 Demonstrates extracting data from external systems through REST APIs.
 
@@ -292,7 +294,7 @@ Implementation Status: 📋 Planned.
 
 ⸻
 
-5. 🗄️ Database Connectivity
+# 5. 🗄️ Database Connectivity
 
 Demonstrates Python integration with relational databases.
 
@@ -318,7 +320,7 @@ Implementation Status: 📋 Planned.
 
 ⸻
 
-6. 🛒 End-to-End Retail ETL Pipeline
+# 6. 🛒 End-to-End Retail ETL Pipeline
 
 The capstone implementation demonstrates a modular ETL pipeline using synthetic retail datasets.
 
@@ -336,9 +338,8 @@ Products	Product details and pricing
 Orders	Customer order transactions
 Payments	Payment transaction information
 
-## 🏗️ Pipeline Architecture
+# 🏗️ Pipeline Architecture
 
-```mermaid
 flowchart TB
 
     A["Retail Data Sources<br/>CSV | JSON | Excel"]
@@ -375,7 +376,7 @@ flowchart TB
     class G,H,I,J processing
     class K database
     class L,M,N analytics
-```
+
 
 Extract – Data Ingestion
 
@@ -428,7 +429,7 @@ Implementation Status: 🚧 Initial pipeline implementation available. Further d
 
 ⸻
 
-7. 🔧 Production-Oriented Python Practices
+# 7. 🔧 Production-Oriented Python Practices
 
 Introduces practical software engineering techniques used in maintainable data engineering applications.
 
@@ -457,7 +458,7 @@ Implementation Status: 📋 Planned.
 
 ⸻
 
-📝 Logging and Error Handling
+# 📝 Logging and Error Handling
 
 The project uses Python’s built-in logging capabilities to capture meaningful application and pipeline execution information.
 
@@ -474,7 +475,7 @@ Planned Capabilities
 
 ⸻
 
-🧪 Unit Testing
+# 🧪 Unit Testing
 
 Unit testing will be used to verify reusable functions and transformation logic.
 
@@ -490,7 +491,7 @@ The initial examples use Python’s built-in unittest. Pytest will be introduced
 
 ⸻
 
-📁 Repository Structure
+# 📁 Repository Structure
 
 python-data-engineering/
 │
@@ -543,7 +544,7 @@ python-data-engineering/
 
 ⸻
 
-🚀 Setup and Execution
+# 🚀 Setup and Execution
 
 Prerequisites
 
@@ -596,7 +597,7 @@ python -m 06_retail_data_pipeline.src.pipeline
 
 ⸻
 
-⚠️ Current Limitations
+# ⚠️ Current Limitations
 
 * Project is currently under development.
 * Initial modules focus on Python fundamentals.
@@ -610,7 +611,7 @@ python -m 06_retail_data_pipeline.src.pipeline
 
 ⸻
 
-🔮 Future Enhancements
+# 🔮 Future Enhancements
 
 * Expand advanced Python programming examples.
 * Introduce Pandas and NumPy for data processing.
@@ -626,7 +627,7 @@ python -m 06_retail_data_pipeline.src.pipeline
 
 ⸻
 
-📌 Project Information
+# 📌 Project Information
 
 Attribute	Details
 Project	Python for Data Engineering
