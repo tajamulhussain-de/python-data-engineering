@@ -336,26 +336,46 @@ Products	Product details and pricing
 Orders	Customer order transactions
 Payments	Payment transaction information
 
-Pipeline Architecture
+## 🏗️ Pipeline Architecture
 
+```mermaid
 flowchart TB
-    A["Retail Data Sources"]
+
+    A["Retail Data Sources<br/>CSV | JSON | Excel"]
+
     A --> B["Customer Data"]
     A --> C["Product Data"]
     A --> D["Order Data"]
     A --> E["Payment Data"]
+
     B --> F["Python Extraction"]
     C --> F
     D --> F
     E --> F
+
     F --> G["Raw Data Processing"]
     G --> H["Data Transformation"]
     H --> I["Business Rules"]
     I --> J["Data Loading"]
+
     J --> K[("PostgreSQL Database")]
+
     K --> L["Customer Analytics"]
     K --> M["Product Analytics"]
     K --> N["Sales Analytics"]
+
+    classDef source fill:#eaf2f8,stroke:#2874a6,color:#154360
+    classDef extraction fill:#ebdef0,stroke:#884ea0,color:#512e5f
+    classDef processing fill:#fdebd0,stroke:#ca6f1e,color:#784212
+    classDef database fill:#e5e7e9,stroke:#717d7e,color:#273746
+    classDef analytics fill:#e8f8f5,stroke:#148f77,color:#0e6251
+
+    class A,B,C,D,E source
+    class F extraction
+    class G,H,I,J processing
+    class K database
+    class L,M,N analytics
+```
 
 Extract – Data Ingestion
 
