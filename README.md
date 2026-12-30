@@ -102,7 +102,7 @@ The final implementation will process data from multiple sources, apply transfor
        width="100%">
 </p>
 
-#Architecture Flow
+# Architecture Flow
 
 ```mermaid
 flowchart TB
@@ -128,16 +128,17 @@ flowchart TB
 
 # Architecture Components
 
-Component	Responsibility
-Source Systems	Provide data through files and APIs.
-Python Extraction	Read data from different sources.
-Data Processing	Handle structured data and file formats.
-Data Transformation	Cleanse and standardize source records.
-Business Rules	Apply business-specific transformation logic.
-Data Loading	Load processed datasets into target tables.
-PostgreSQL	Store structured and processed data.
-Logging	Capture pipeline execution information.
-Unit Testing	Verify reusable functions and transformations.
+| Component | Responsibility |
+|:---|:---|
+| Source Systems | Provide data through files and APIs. |
+| Python Extraction | Read data from different sources. |
+| Data Processing | Handle structured data and file formats. |
+| Data Transformation | Cleanse and standardize source records. |
+| Business Rules | Apply business-specific transformation logic. |
+| Data Loading | Load processed datasets into target tables. |
+| PostgreSQL | Store structured and processed data. |
+| Logging | Capture pipeline execution information. |
+| Unit Testing | Verify reusable functions and transformations. |
 
 ⸻
 
@@ -145,20 +146,21 @@ Unit Testing	Verify reusable functions and transformations.
 
 The project uses Python and supporting libraries for data processing, API integration, database connectivity, and software development.
 
-Category	Technology
-Programming Language	Python 3.10+
-Data Manipulation	Pandas
-Numerical Processing	NumPy
-API Integration	Requests
-Database Connectivity	SQLAlchemy
-Relational Database	PostgreSQL
-File Processing	CSV, JSON, Excel
-Columnar Storage	Apache Parquet
-Parquet Processing	PyArrow
-Unit Testing	Pytest, unittest
-Logging	Python Logging
-Development Environment	Visual Studio Code
-Version Control	Git, GitHub
+| Category | Technology |
+|:---|:---|
+| Programming Language | Python 3.10+ |
+| Data Manipulation | Pandas |
+| Numerical Processing | NumPy |
+| API Integration | Requests |
+| Database Connectivity | SQLAlchemy |
+| Relational Database | PostgreSQL |
+| File Processing | CSV, JSON, Excel |
+| Columnar Storage | Apache Parquet |
+| Parquet Processing | PyArrow |
+| Unit Testing | Pytest, unittest |
+| Logging | Python Logging |
+| Development Environment | Visual Studio Code |
+| Version Control | Git, GitHub |
 
 Third-party libraries will be introduced as required by individual modules. Initial implementations will use Python’s standard library wherever practical.
 
@@ -168,14 +170,15 @@ Third-party libraries will be introduced as required by individual modules. Init
 
 The project is divided into seven modules to demonstrate Python programming and its application to data engineering.
 
-Module	Description	Status
-01	Python Fundamentals	🚧 In Progress
-02	Advanced Python Programming	📋 Planned
-03	File Handling and Data Processing	📋 Planned
-04	REST API Integration	📋 Planned
-05	Database Connectivity	📋 Planned
-06	End-to-End Retail ETL Pipeline	📋 Planned
-07	Production-Oriented Python Practices	📋 Planned
+| Module | Description | Status |
+|:---:|---|:---:|
+| 01 | 🐍 Python Fundamentals | 🚧 In Progress |
+| 02 | 🚀 Advanced Python Programming | 📋 Planned |
+| 03 | 📂 File Handling and Data Processing | 📋 Planned |
+| 04 | 🌐 REST API Integration | 📋 Planned |
+| 05 | 🗄️ Database Connectivity | 📋 Planned |
+| 06 | 🛒 End-to-End Retail ETL Pipeline | 📋 Planned |
+| 07 | ⚙️ Production-Oriented Python Practices | 📋 Planned |
 
 ⸻
 
@@ -202,13 +205,14 @@ Practical Examples
 * Financial calculations.
 * Basic data transformations.
 
-Current Implementation
+### 📂 Current Implementation
 
-File	Description
-01_variables_and_data_types.py	Python variables and data types
-02_conditions_and_loops.py	Conditional statements and loops
-03_functions.py	Reusable Python functions
-04_customer_data.py	Customer data processing and type conversion
+| File | Description |
+|---|---|
+| `01_variables_and_data_types.py` | Python variables and data types |
+| `02_conditions_and_loops.py` | Conditional statements and loops |
+| `03_functions.py` | Reusable Python functions |
+| `04_customer_data.py` | Customer data processing and type conversion |
 
 ⸻
 
@@ -324,22 +328,24 @@ Implementation Status: 📋 Planned.
 
 The capstone implementation demonstrates a modular ETL pipeline using synthetic retail datasets.
 
-Business Scenario
+## Business Scenario
 
 A retail organization receives customer, product, order, and payment information from multiple source systems.
 
 The objective is to consolidate these datasets, apply business transformations, and load structured data into PostgreSQL for analytical consumption.
 
-Source Datasets
+### 📂 Source Datasets
 
-Dataset	Description
-Customers	Customer master information
-Products	Product details and pricing
-Orders	Customer order transactions
-Payments	Payment transaction information
+| Dataset | Description |
+|---|---|
+| Customers | Customer master information |
+| Products | Product details and pricing |
+| Orders | Customer order transactions |
+| Payments | Payment transaction information |
 
 # 🏗️ Pipeline Architecture
 
+```mermaid
 flowchart TB
 
     A["Retail Data Sources<br/>CSV | JSON | Excel"]
@@ -376,7 +382,7 @@ flowchart TB
     class G,H,I,J processing
     class K database
     class L,M,N analytics
-
+```
 
 Extract – Data Ingestion
 
@@ -419,11 +425,14 @@ Implementation includes:
 
 Expected Business Outputs
 
-Output	Business Purpose
-Customer Summary	Customer-level purchase information
-Product Sales Summary	Product-level sales analysis
-Order Summary	Order-level business reporting
-Payment Summary	Payment transaction reporting
+# 📊 Expected Business Outputs
+
+| Output | Business Purpose |
+|---|---|
+| Customer Summary | Customer-level purchase information |
+| Product Sales Summary | Product-level sales analysis |
+| Order Summary | Order-level business reporting |
+| Payment Summary | Payment transaction reporting |
 
 Implementation Status: 🚧 Initial pipeline implementation available. Further development planned.
 
@@ -493,6 +502,9 @@ The initial examples use Python’s built-in unittest. Pytest will be introduced
 
 # 📁 Repository Structure
 
+## 📁 Repository Structure
+
+```text
 python-data-engineering/
 │
 ├── README.md
@@ -500,11 +512,8 @@ python-data-engineering/
 ├── requirements.txt
 │
 ├── 01_python_fundamentals/
-│   ├── 01_variables_and_data_types.py
-│   ├── 02_conditions_and_loops.py
-│   ├── 03_functions.py
-│   ├── 04_customer_data.py
-│   └── README.md
+│   ├── README.md
+│   └── 01_Python_Fundamentals.ipynb
 │
 ├── 02_advanced_python/
 │   └── README.md
@@ -541,6 +550,7 @@ python-data-engineering/
 │
 └── images/
     └── python_data_engineering_architecture.png
+```
 
 ⸻
 
@@ -629,20 +639,22 @@ python -m 06_retail_data_pipeline.src.pipeline
 
 # 📌 Project Information
 
-Attribute	Details
-Project	Python for Data Engineering
-Architecture	Modular Python ETL
-Programming Language	Python
-Data Processing	Pandas, NumPy
-API Integration	REST APIs
-Database	PostgreSQL
-Database Connectivity	SQLAlchemy
-File Formats	CSV, JSON, Excel, Parquet
-Testing	unittest, Pytest
-Logging	Python Logging
-Development Environment	Visual Studio Code
-Version Control	Git, GitHub
-Author	Tajamul Hussain
+
+| Attribute | Details |
+|---|---|
+| Project | Python for Data Engineering |
+| Architecture | Modular Python ETL |
+| Programming Language | Python |
+| Data Processing | Pandas, NumPy |
+| API Integration | REST APIs |
+| Database | PostgreSQL |
+| Database Connectivity | SQLAlchemy |
+| File Formats | CSV, JSON, Excel, Parquet |
+| Testing | unittest, Pytest |
+| Logging | Python Logging |
+| Development Environment | Visual Studio Code |
+| Version Control | Git, GitHub |
+| Author | Tajamul Hussain |
 
 ⸻
 
